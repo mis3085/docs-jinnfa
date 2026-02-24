@@ -3,363 +3,388 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://smp.jinnfa.com/ru/news/video/</loc>
+    <loc>https://smp.jinnfa.com/ru/application-overview/automotive-parts/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/news/video/"
+      href="https://smp.jinnfa.com/en/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/news/video/"
+      href="https://smp.jinnfa.com/de/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/news/video/"
+      href="https://smp.jinnfa.com/es/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/news/video/"
+      href="https://smp.jinnfa.com/fr/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/news/video/"
+      href="https://smp.jinnfa.com/it/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/news/video/"
+      href="https://smp.jinnfa.com/pt/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/news/video/"
+      href="https://smp.jinnfa.com/ar/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/news/video/"
+      href="https://smp.jinnfa.com/hi/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/news/video/"
+      href="https://smp.jinnfa.com/ja/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/news/video/"
+      href="https://smp.jinnfa.com/ko/application-overview/automotive-parts/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/application-overview/automotive-parts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/news/video/"
+      href="https://smp.jinnfa.com/ru/application-overview/automotive-parts/"
     />
   </url>
   <url>
-    <loc>https://smp.jinnfa.com/ru/contactus/login/</loc>
+    <loc>https://smp.jinnfa.com/ru/application-overview/aerospace/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/contactus/login/"
+      href="https://smp.jinnfa.com/en/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/contactus/login/"
+      href="https://smp.jinnfa.com/de/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/contactus/login/"
+      href="https://smp.jinnfa.com/es/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/contactus/login/"
+      href="https://smp.jinnfa.com/fr/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/contactus/login/"
+      href="https://smp.jinnfa.com/it/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/contactus/login/"
+      href="https://smp.jinnfa.com/pt/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/contactus/login/"
+      href="https://smp.jinnfa.com/ar/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/contactus/login/"
+      href="https://smp.jinnfa.com/hi/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/contactus/login/"
+      href="https://smp.jinnfa.com/ja/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/contactus/login/"
+      href="https://smp.jinnfa.com/ko/application-overview/aerospace/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/application-overview/aerospace/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/contactus/login/"
+      href="https://smp.jinnfa.com/ru/application-overview/aerospace/"
     />
   </url>
   <url>
-    <loc>https://smp.jinnfa.com/ru/catalog/</loc>
+    <loc>https://smp.jinnfa.com/ru/application-overview/medical/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/catalog/"
+      href="https://smp.jinnfa.com/en/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/catalog/"
+      href="https://smp.jinnfa.com/de/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/catalog/"
+      href="https://smp.jinnfa.com/es/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/catalog/"
+      href="https://smp.jinnfa.com/fr/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/catalog/"
+      href="https://smp.jinnfa.com/it/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/catalog/"
+      href="https://smp.jinnfa.com/pt/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/catalog/"
+      href="https://smp.jinnfa.com/ar/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/catalog/"
+      href="https://smp.jinnfa.com/hi/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/catalog/"
+      href="https://smp.jinnfa.com/ja/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/catalog/"
+      href="https://smp.jinnfa.com/ko/application-overview/medical/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/application-overview/medical/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/catalog/"
+      href="https://smp.jinnfa.com/ru/application-overview/medical/"
     />
   </url>
   <url>
-    <loc>https://smp.jinnfa.com/ru/news/</loc>
+    <loc>https://smp.jinnfa.com/ru/news-2/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/news/"
+      href="https://smp.jinnfa.com/en/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/news/"
+      href="https://smp.jinnfa.com/de/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/news/"
+      href="https://smp.jinnfa.com/es/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/news/"
+      href="https://smp.jinnfa.com/fr/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/news/"
+      href="https://smp.jinnfa.com/it/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/news/"
+      href="https://smp.jinnfa.com/pt/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/news/"
+      href="https://smp.jinnfa.com/ar/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/news/"
+      href="https://smp.jinnfa.com/hi/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/news/"
+      href="https://smp.jinnfa.com/ja/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/news/"
+      href="https://smp.jinnfa.com/ko/news-2/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/news-2/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/news/"
+      href="https://smp.jinnfa.com/ru/news-2/"
     />
   </url>
   <url>
-    <loc>https://smp.jinnfa.com/ru/company/policy/</loc>
+    <loc>https://smp.jinnfa.com/ru/application-overview/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/company/policy/"
+      href="https://smp.jinnfa.com/en/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/company/policy/"
+      href="https://smp.jinnfa.com/de/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/company/policy/"
+      href="https://smp.jinnfa.com/es/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/company/policy/"
+      href="https://smp.jinnfa.com/fr/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/company/policy/"
+      href="https://smp.jinnfa.com/it/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/company/policy/"
+      href="https://smp.jinnfa.com/pt/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/company/policy/"
+      href="https://smp.jinnfa.com/ar/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/company/policy/"
+      href="https://smp.jinnfa.com/hi/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/company/policy/"
+      href="https://smp.jinnfa.com/ja/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/company/policy/"
+      href="https://smp.jinnfa.com/ko/application-overview/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/application-overview/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/company/policy/"
+      href="https://smp.jinnfa.com/ru/application-overview/"
     />
   </url>
   <url>
-    <loc>https://smp.jinnfa.com/ru/cnc-lathe/</loc>
+    <loc>https://smp.jinnfa.com/ru/featured-products-9/search-by-max-machining-diameter-7/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/cnc-lathe/"
+      href="https://smp.jinnfa.com/en/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/cnc-lathe/"
+      href="https://smp.jinnfa.com/de/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/cnc-lathe/"
+      href="https://smp.jinnfa.com/es/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/cnc-lathe/"
+      href="https://smp.jinnfa.com/fr/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/cnc-lathe/"
+      href="https://smp.jinnfa.com/it/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/cnc-lathe/"
+      href="https://smp.jinnfa.com/pt/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/cnc-lathe/"
+      href="https://smp.jinnfa.com/ar/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/cnc-lathe/"
+      href="https://smp.jinnfa.com/hi/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/cnc-lathe/"
+      href="https://smp.jinnfa.com/ja/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/cnc-lathe/"
+      href="https://smp.jinnfa.com/ko/featured-products-9/search-by-max-machining-diameter-7/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/cnc-lathe/"
+      href="https://smp.jinnfa.com/ru/featured-products-9/search-by-max-machining-diameter-7/"
     />
   </url>
   <url>
@@ -398,13 +423,13 @@
     />
     <xhtml:link
       rel="alternate"
-      hreflang="hi"
-      href="https://smp.jinnfa.com/hi/"
+      hreflang="ar"
+      href="https://smp.jinnfa.com/ar/"
     />
     <xhtml:link
       rel="alternate"
-      hreflang="ko"
-      href="https://smp.jinnfa.com/ko/"
+      hreflang="hi"
+      href="https://smp.jinnfa.com/hi/"
     />
     <xhtml:link
       rel="alternate"
@@ -413,8 +438,13 @@
     />
     <xhtml:link
       rel="alternate"
-      hreflang="ar"
-      href="https://smp.jinnfa.com/ar/"
+      hreflang="ko"
+      href="https://smp.jinnfa.com/ko/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/"
     />
     <xhtml:link
       rel="alternate"
@@ -423,63 +453,63 @@
     />
   </url>
   <url>
-    <loc>https://smp.jinnfa.com/ru/company/</loc>
+    <loc>https://smp.jinnfa.com/ru/featured-products-9/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.jinnfa.com/en/company/"
+      href="https://smp.jinnfa.com/en/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.jinnfa.com/de/company/"
+      href="https://smp.jinnfa.com/de/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.jinnfa.com/es/company/"
+      href="https://smp.jinnfa.com/es/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.jinnfa.com/fr/company/"
+      href="https://smp.jinnfa.com/fr/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.jinnfa.com/it/company/"
+      href="https://smp.jinnfa.com/it/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.jinnfa.com/pt/company/"
+      href="https://smp.jinnfa.com/pt/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.jinnfa.com/ar/company/"
+      href="https://smp.jinnfa.com/ar/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.jinnfa.com/hi/company/"
+      href="https://smp.jinnfa.com/hi/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.jinnfa.com/ja/company/"
+      href="https://smp.jinnfa.com/ja/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.jinnfa.com/ko/company/"
+      href="https://smp.jinnfa.com/ko/featured-products-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.jinnfa.com/ru/company/"
+      href="https://smp.jinnfa.com/ru/featured-products-9/"
     />
   </url>
   <url>
@@ -538,8 +568,258 @@
     />
     <xhtml:link
       rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/contactus/"
+    />
+    <xhtml:link
+      rel="alternate"
       hreflang="ru"
       href="https://smp.jinnfa.com/ru/contactus/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.jinnfa.com/ru/featured-products-9/fixed-headstock-cnc-lathe-6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.jinnfa.com/en/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.jinnfa.com/de/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.jinnfa.com/es/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.jinnfa.com/fr/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.jinnfa.com/it/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.jinnfa.com/pt/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.jinnfa.com/ar/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.jinnfa.com/hi/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.jinnfa.com/ja/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.jinnfa.com/ko/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.jinnfa.com/ru/featured-products-9/fixed-headstock-cnc-lathe-6/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.jinnfa.com/ru/featured-products-9/swiss-type-cnc-lathe-5/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.jinnfa.com/en/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.jinnfa.com/de/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.jinnfa.com/es/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.jinnfa.com/fr/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.jinnfa.com/it/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.jinnfa.com/pt/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.jinnfa.com/ar/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.jinnfa.com/hi/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.jinnfa.com/ja/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.jinnfa.com/ko/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.jinnfa.com/ru/featured-products-9/swiss-type-cnc-lathe-5/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.jinnfa.com/ru/application-overview/electronics/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.jinnfa.com/en/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.jinnfa.com/de/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.jinnfa.com/es/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.jinnfa.com/fr/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.jinnfa.com/it/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.jinnfa.com/pt/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.jinnfa.com/ar/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.jinnfa.com/hi/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.jinnfa.com/ja/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.jinnfa.com/ko/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.jinnfa.com/zh-tw/application-overview/electronics/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.jinnfa.com/ru/application-overview/electronics/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.jinnfa.com/ru/news-2/catalog/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.jinnfa.com/en/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.jinnfa.com/de/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.jinnfa.com/es/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.jinnfa.com/fr/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.jinnfa.com/it/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.jinnfa.com/pt/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.jinnfa.com/ar/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.jinnfa.com/hi/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.jinnfa.com/ja/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.jinnfa.com/ko/news-2/catalog/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.jinnfa.com/ru/news-2/catalog/"
     />
   </url>
 </urlset>
